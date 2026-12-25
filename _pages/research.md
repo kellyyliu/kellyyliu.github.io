@@ -10,7 +10,7 @@ nav_order: 1
 
 ### [Higher Education and Long-Term Health: Evidence from China’s College Entrance Exam Suspension](https://drive.google.com/file/d/1JD2pR_LKRFN-EVKZeMrIYRmaqREs9XQn/view?usp=sharing)
 
-**[[Draft](https://drive.google.com/file/d/1JD2pR_LKRFN-EVKZeMrIYRmaqREs9XQn/view?usp=sharing)]** | **[[Slides](https://drive.google.com/file/d/1c_U47Q-69GZSRjd1-zEqfsEo8SAarBkj/view?usp=drive_link)]** | **[[Video](https://drive.google.com/file/d/1eiUYtE9PlKNdn2Dklj2YNOvA8nL2ZpIe/view?usp=drive_link)]**
+**[[Draft](https://drive.google.com/file/d/1JD2pR_LKRFN-EVKZeMrIYRmaqREs9XQn/view?usp=sharing)]** | **[[Slides](https://drive.google.com/file/d/1c_U47Q-69GZSRjd1-zEqfsEo8SAarBkj/view?usp=drive_link)]** | **[[Video](https://drive.google.com/file/d/1eiUYtE9PlKNdn2Dklj2YNOvA8nL2ZpIe/view?usp=drive_link)]** | **[[3MT Video](https://drive.google.com/file/d/12nmAfMKDk8cRtjvhi393xTfH6VjSbzgk/view?usp=drive_link)]**
 
 > **Abstract:** Higher education is widely viewed as improving health, yet its effects on diagnosed chronic morbidity may differ from its effects on broader dimensions of health. This paper examines these effects using cohorts whose college access was disrupted by China’s suspension of college entrance examinations between 1966 and 1969. The abrupt and unanticipated suspension provides unusually clean variation for identifying the causal effects of higher education on later-life health and, unlike the expansion studied in most quasi-experimental research, offers a rare contraction in educational opportunity. Using a fuzzy regression discontinuity design, I find that college completion increases diagnosed chronic morbidity, while physical, mental, and cognitive health show little systematic deterioration. College completion also increases health investments along two distinct margins: healthier behaviors and greater preventive care and healthcare contact. In addition, it increases employment-based health insurance and wealth. Together, these results are consistent with education affecting both health production and disease detection, highlighting why diagnosed morbidity and broader health measures need not move together in response to education.
 
@@ -26,7 +26,7 @@ nav_order: 1
 
 ### **Unequal Transitions: The Gender- and Occupation-Specific Effects of Retirement on Repeat Hospitalizations in China.** with Lele Zhao, Lu Yao, and Guisong Wang.
 
-[Resubmitted to *The Journal of the Economics of Ageing*]
+[Revise and Resubmit]
 
 **Abstract:** Retirement may reshape inpatient healthcare utilization by changing the opportunity cost of seeking care and the allocation of time between paid work and family responsibilities. We examine these changes in China, where statutory retirement ages differ by gender and occupation. Using administrative discharge records from a tertiary hospital, we implement a fuzzy regression discontinuity design around the retirement thresholds for men, blue-collar women, and white-collar women. Our primary outcomes identify admissions that follow a previous discharge from the same hospital within 28 or 90 days, capturing patterns of repeat inpatient utilization among observed admissions rather than population-level readmission risk. We find substantial positive estimates for short-term repeat admissions among white-collar women, while corresponding estimates for the other groups are close to zero. In contrast, estimates for length of stay, in-hospital mortality, and per-admission expenditures are imprecise and statistically insignificant. Supplementary analyses suggest that planned or recurring treatment may contribute to the observed readmission patterns. Complementary survey evidence documents changes in grandchild caregiving and psychosocial well-being, consistent with a shift in healthcare-seeking behaviors. Our findings highlight heterogeneous patterns of recurrent inpatient care across gender- and occupation-specific statutory retirement transitions.
 
@@ -42,13 +42,13 @@ nav_order: 1
 
 ### **The Hidden Costs of Police Brutality: Police-Involved Killings and Public Finance.** with Feng Chen, Stephanie F. Cheng, and Wei Long.
 
-[Draft Upon Request]
+[Draft Available Upon Request]
 
 **Abstract:** This paper studies how shocks to government stewardship are reflected in capital markets, using police-involved killings as salient public events. Using bond-level data from the U.S. municipal primary market from 2000 to 2019, we show that police-involved killings increase municipal bond offering spreads. Instrumental variable estimates imply that one additional fatal encounter in the prior 12 months raises spreads by about 6 basis points, with larger effects for incidents receiving greater media coverage. These responses reflect heightened fiscal risk, weakened confidence in local stewardship, and social disruption amplified by local investor exposure, extending the economic consequences beyond litigation and settlement costs.
 
 ### **Gender Identity, Race, Ethnicity, and Health Insurance Discrimination in Access to Mental Health Care: Evidence from an Audit Correspondence Field Experiment.** with Patrick Button, Barbara Lundebjerg, Luca Fumarco, and Benjamin Harrell.
 
-[Draft Upon Request]
+[Draft Available Upon Request]
 
 **Abstract:** We use a correspondence experiment to test if mental health providers (MHPs) (those who do talk therapy, such as therapists and psychologists) discriminate against prospective clients based on gender identity, gender, race, ethnicity, and health insurance or payment type. We send emails requesting appointments to MHPs in the United States. The emails come from fictitious prospective clients who have on-average identical emails, but signal a different gender identity, gender, race, ethnicity, and health insurance status or payment method. We test for differential treatment by MHPs by comparing response quality and response rates. We will then test for statistical discrimination and other explanatory factors by determining how discrimination varies by factors such as local demographics and social attitudes, pro- or anti-trans laws, and MHP characteristics.
 
